@@ -1,0 +1,15 @@
+flask
+langchain
+faiss-cpu
+python-dotenv
+PyMuPDF
+google-generativeai
+sentence-transformers
+huggingface-hub
+langchain-community
+langchain-huggingface
+tqdm
+langchain_groq
+transformers
+torch
+
